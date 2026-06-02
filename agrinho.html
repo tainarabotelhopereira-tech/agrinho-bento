@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte, Futuro Sustentável</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f8f2;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+}
+
+nav{
+    background:#1b5e20;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#1b5e20;
+    margin-bottom:30px;
+    font-size:2.3rem;
+}
+
+.intro{
+    text-align:center;
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+.estatisticas{
+    background:#2e7d32;
+    color:white;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.numero{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.video{
+    text-align:center;
+}
+
+iframe{
+    width:90%;
+    max-width:900px;
+    height:500px;
+    border:none;
+    border-radius:12px;
+}
+
+.botao{
+    display:block;
+    margin:30px auto;
+    background:#43a047;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#2e7d32;
+}
+
+#mensagem{
+    text-align:center;
+    font-size:1.2rem;
+    color:#1b5e20;
+    margin-top:20px;
+    font-weight:bold;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    iframe{
+        height:250px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>🌱 Agro Forte, Futuro Sustentável</h1>
+        <p>
+            Equilíbrio entre produção agrícola e preservação ambiental para garantir
+            desenvolvimento econômico, segurança alimentar e qualidade de vida para as futuras gerações.
+        </p>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#introducao">Introdução</a></li>
+        <li><a href="#desafios">Desafios</a></li>
+        <li><a href="#solucoes">Soluções</a></li>
+        <li><a href="#estatisticas">Dados</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+    </ul>
+</nav>
+
+<section id="introducao">
+    <h2>🌾 O Papel do Agronegócio</h2>
+
+    <div class="intro">
+        <p>
+            O agronegócio é um dos principais pilares da economia brasileira,
+            responsável pela produção de alimentos, geração de empregos e
+            desenvolvimento de diversas regiões do país.
+        </p>
+
+        <br>
+
+        <p>
+            Porém, o crescimento da produção precisa caminhar junto com a
+            preservação dos recursos naturais. A sustentabilidade surge como
+            uma estratégia essencial para produzir mais, utilizando menos recursos
+            e reduzindo os impactos ambientais.
+        </p>
+    </div>
+</section>
+
+<section id="desafios">
+    <h2>⚠️ Principais Desafios</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🔥 Mudanças Climáticas</h3>
+            <p>
+                Secas prolongadas, enchentes e temperaturas extremas afetam
+                diretamente a produção agrícola.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Escassez de Água</h3>
+            <p>
+                O uso inadequado dos recursos hídricos pode comprometer a
+                produtividade e o abastecimento futuro.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌳 Desmatamento</h3>
+            <p>
+                A expansão agrícola sem planejamento pode causar perda de
+                biodiversidade e degradação ambiental.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Uso Excessivo de Insumos</h3>
+            <p>
+                O uso inadequado de fertilizantes e defensivos pode impactar
+                solos, rios e ecossistemas.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="solucoes">
+    <h2>✅ Soluções Sustentáveis</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🚜 Agricultura de Precisão</h3>
+            <p>
+                Uso de drones, GPS e sensores para monitorar lavouras e reduzir desperdícios.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Plantio Direto</h3>
+            <p>
+                Técnica que preserva o solo, reduz erosões e melhora a retenção de água.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>♻️ Energia Renovável</h3>
+            <p>
+                Utilização de energia solar e biomassa para diminuir emissões de carbono.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌳 Recuperação de Áreas Degradadas</h3>
+            <p>
+                Reflorestamento e proteção de nascentes ajudam a restaurar ecossistemas.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="estatisticas" class="estatisticas">
+    <h2 style="color:white;">📊 Dados Importantes</h2>
+
+    <div class="stats">
+        <div>
+            <div class="numero">27%</div>
+            <p>Participação do agro no PIB brasileiro</p>
+        </div>
+
+        <div>
+            <div class="numero">40%</div>
+            <p>Uso de tecnologias sustentáveis em expansão</p>
+        </div>
+
+        <div>
+            <div class="numero">100%</div>
+            <p>Dependência da agricultura para a produção de alimentos</p>
+        </div>
+
+        <div>
+            <div class="numero">+200M</div>
+            <p>Pessoas alimentadas pela produção nacional</p>
+        </div>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>📸 Agricultura e Sustentabilidade</h2>
+
+    <div class="galeria">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399" alt="">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef" alt="">
+    </div>
+</section>
+
+<section class="video">
+    <h2>🎥 Conheça Mais Sobre Agricultura Sustentável</h2>
+
+    <iframe src="https://www.youtube.com/embed/B-nEYsyRlYo"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<section>
+    <h2>💡 Curiosidades</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌎 Sustentabilidade</h3>
+            <p>
+                Produzir de forma sustentável significa atender às necessidades atuais
+                sem comprometer as futuras gerações.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚁 Tecnologia no Campo</h3>
+            <p>
+                Drones podem identificar pragas, falhas de plantio e necessidades
+                de irrigação com alta precisão.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Solo Vivo</h3>
+            <p>
+                Solos saudáveis armazenam mais água e nutrientes, aumentando a produtividade.
+            </p>
+        </div>
+    </div>
+
+    <button class="botao" onclick="mostrarMensagem()">
+        Clique para uma mensagem sustentável
+    </button>
+
+    <div id="mensagem"></div>
+</section>
+
+<footer>
+    <h3>Agro Forte, Futuro Sustentável</h3>
+    <p>
+        Produzir mais, preservar melhor e garantir um futuro equilibrado
+        para a sociedade e para o meio ambiente.
+    </p>
+</footer>
+
+<script>
+function mostrarMensagem(){
+    document.getElementById("mensagem").innerHTML =
+    "🌱 Cada ação sustentável no campo representa mais alimentos, mais desenvolvimento e mais proteção ao planeta.";
+}
+</script>
+
+</body>
+</html>
